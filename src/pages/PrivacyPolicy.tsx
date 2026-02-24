@@ -88,7 +88,7 @@ const PrivacyPolicy = () => {
                   <h3 className="text-lg font-semibold text-black mb-2">How to withdraw consent:</h3>
                   <p className="text-gray-700 leading-relaxed">
                     You can withdraw your consent or opt out of communications anytime by emailing us at{" "}
-                    your contact email (add when ready)
+                    Alphawavesolutions5@gmail.com
                   </p>
                 </div>
               </div>
@@ -189,7 +189,7 @@ const PrivacyPolicy = () => {
               </ul>
               <p className="text-gray-700 leading-relaxed mt-4">
                 To exercise your rights, contact us at{" "}
-                your contact email (add when ready)
+                Alphawavesolutions5@gmail.com
               </p>
             </div>
 
@@ -201,8 +201,10 @@ const PrivacyPolicy = () => {
               </p>
               <div className="mt-4 space-y-2">
                 <p className="text-gray-700">
-                  <strong>Email:</strong>{" "}
-                  your contact email (add when ready)
+                  <strong>Email:</strong> Alphawavesolutions5@gmail.com
+                </p>
+                <p className="text-gray-700">
+                  <strong>Phone:</strong> +91 9741878483
                 </p>
               </div>
             </div>

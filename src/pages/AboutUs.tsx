@@ -1,7 +1,6 @@
 import img1 from "../assets/aboutus/aboutus.webp";
 import whyWeStarted1 from "../assets/aboutus/Why We Started 1.png";
 import whyWeStarted2 from "../assets/aboutus/Why We Started 2.webp";
-import founder from "../assets/Founder.webp";
 import PageBanner from "../components/PageBanner";
 import banner from "../assets/banners/whoweare.webp";
 import partnership1 from "../assets/aboutus/Partnership 1.jpg";
@@ -36,7 +35,6 @@ const AboutUs = () => {
   const section3Ref = useScrollAnimation({ threshold: 0.1 });
   const section4Ref = useScrollAnimation({ threshold: 0.1 });
   const section5Ref = useScrollAnimation({ threshold: 0.1 });
-  const section6Ref = useScrollAnimation({ threshold: 0.1 });
 
   return (
     <>
@@ -70,17 +68,6 @@ const AboutUs = () => {
                 Founded on the idea that great technology starts with
                 understanding, we transform your alpha into impactful solutions
                 that align with your vision and drive growth.
-                <br />
-                <br />
-                Our name,{" "}
-                <span className="font-glacial text-yellowClr">
-                  “Specs”
-                </span>{" "}
-                (specifications) and{" "}
-                <span className="font-glacial text-yellowClr">“Lo”</span>{" "}
-                (“take” in Hindi), reflects our mission: to take your unique
-                requirements and deliver future-ready solutions that empower you
-                to thrive in an ever-evolving world.
               </p>
             </div>
             <div className="">
@@ -212,55 +199,8 @@ const AboutUs = () => {
         </div>
       </div>
       <section
-        id="founder"
-        ref={section5Ref}
-        className="py-16 bg-background opacity-0 translate-y-8 transition-all duration-1000"
-      >
-        <div className="wrapper space-y-9">
-          <div className="grid lg:grid-cols-[1fr,30%] gap-4 md:gap-8">
-            <div className="space-y-3">
-              <h2 className="text1 w-fit">
-                From Our{" "}
-                <span className="text-yellowClr font-glacial">Founder !</span>
-                <hr className="border border-yellowClr" />
-              </h2>
-              <div className="space-y-5 py-3">
-                <p className="desc pt-3">
-                  Growing up, I was the kid who noticed the details others
-                  missed. I played games under the name “Specs,” a reminder to
-                  always focus and see what others overlook. Years later, my
-                  brother Tanmay nudged me to take that mindset and build
-                  something real. That is how Alpha Wave Solutions was born.
-                  <br />
-                  <br />
-                  As a data engineer turned founder, I saw too many businesses
-                  wasting time on tech that almost fits but never truly serves
-                  them. I wanted to change that.
-                  <br />
-                  <br />
-                  Technology should not be about trends. It should help you
-                  grow, adapt, and lead.
-                </p>
-                <br />
-                <p className="desc text-yellowClr">
-                  Ruchir Mandora <br />
-                  Founder & CEO, Alpha Wave Solutions
-                </p>
-              </div>
-            </div>
-            <div className="relative mx-auto before:translate-x-3 before:translate-y-3 before:bg-yellowClr before:w-full before:h-full before:absolute before:inset-0 before:z-[-1] before:rounded-3xl">
-              <img
-                src={founder}
-                alt="Founder"
-                className="h-full w-full border-4 border-black aspect-[4/3] object-cover rounded-3xl"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-      <section
         id="contact"
-        ref={section6Ref}
+        ref={section5Ref}
         className="py-14 bg-white opacity-0 translate-y-8 transition-all duration-1000"
       >
         <CTA />

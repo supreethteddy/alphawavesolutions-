@@ -122,7 +122,7 @@ const Disclaimer = () => {
               </p>
               <div className="mt-4 space-y-2">
                 <p className="text-gray-700">
-                  <strong>Email:</strong> Add your contact email when ready
+                  <strong>Email:</strong> Alphawavesolutions5@gmail.com | <strong>Phone:</strong> +91 9741878483
                 </p>
               </div>
             </div>

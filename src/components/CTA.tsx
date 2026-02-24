@@ -1,39 +1,7 @@
 import bgImg1 from "../assets/cta/cta-bg-1.webp";
 import img1 from "../assets/cta/cta-1.png";
-import { useState } from "react";
-import toast from "react-hot-toast";
 
 const CTA = () => {
-  const [isDownloading, setIsDownloading] = useState(false);
-
-  const handleDownloadBrochure = async () => {
-    setIsDownloading(true);
-    try {
-      // Show loading toast
-      toast.loading('Preparing brochure download...', { id: 'brochure-download' });
-      
-      // Create a temporary anchor element to trigger download
-      const link = document.createElement('a');
-      link.href = '/assets/Alphaawavesolutions_Brochure.pdf';
-      link.download = 'Alphaawavesolutions_Brochure.pdf';
-      link.target = '_blank';
-      
-      // Append to body, click, and remove
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      
-      // Show success toast
-      toast.success('Brochure download started!', { id: 'brochure-download' });
-    } catch (error) {
-      console.error('Error downloading brochure:', error);
-      toast.error('Failed to download brochure. Please try again.', { id: 'brochure-download' });
-      // Fallback to opening in new tab if download fails
-      window.open('/assets/Alphaawavesolutions_Brochure.pdf', '_blank');
-    } finally {
-      setIsDownloading(false);
-    }
-  };
   return (
     <div className="py-14">
       <div className="wrapper">
@@ -50,18 +18,11 @@ const CTA = () => {
                 Take the Next Step with Alpha Wave Solutions
               </h3>
               <p className="desc">
-                Download our brochure to see how we turn your alpha into
-                future-ready digital solutions, with our services, approach, and
-                vision inside.
+                We deliver web and app development, AI solutions, data science, and
+                full-cycle product builds. From process automation and cloud scaling
+                to dashboards and conversational AI, we partner with you from vision
+                to deployment so your solutions grow with your business.
               </p>
-              <div className="pt-3">
-                <button
-                  onClick={handleDownloadBrochure}
-                  className="btn bg-accent text-accent-foreground hover:bg-accent-hover hover:text-white border border-accent"
-                >
-                  Download Brochure
-                </button>
-              </div>
             </div>
             <div className="w-full flex sm:justify-end">
               <img

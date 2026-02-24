@@ -144,7 +144,12 @@ const ContactSection = ({ onClose }: ContactSectionProps = {}) => {
                 </div>
                 <div>
                   <p className="font-bold text-white text-lg">Email</p>
-                  <p className="text-white">Add your email when ready</p>
+                  <a
+                    href="mailto:Alphawavesolutions5@gmail.com"
+                    className="text-white hover:text-accent transition-colors"
+                  >
+                    Alphawavesolutions5@gmail.com
+                  </a>
                 </div>
               </div>
 
@@ -154,7 +159,12 @@ const ContactSection = ({ onClose }: ContactSectionProps = {}) => {
                 </div>
                 <div>
                   <p className="font-bold text-white text-lg">Phone</p>
-                  <p className="text-white">Add your phone when ready</p>
+                  <a
+                    href="tel:+919741878483"
+                    className="text-white hover:text-accent transition-colors"
+                  >
+                    +91 9741878483
+                  </a>
                 </div>
               </div>
             </div>
