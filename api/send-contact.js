@@ -13,7 +13,9 @@ export default async function handler(req, res) {
 
   if (!apiKey || !recipient) {
     return res.status(500).json({
-      error: "Server misconfiguration: RESEND_API_KEY and CONTACT_RECIPIENT_EMAIL must be set",
+      error: `Server misconfiguration: RESEND_API_KEY is ${apiKey ? "set" : "missing"}, CONTACT_RECIPIENT_EMAIL is ${
+        recipient ? "set" : "missing"
+      }`,
     });
   }
 
